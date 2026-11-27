@@ -70,16 +70,18 @@ The findings provide business recommendations to improve customer retention, opt
 
     <div class="project-content">
       <!-- [GANTI JUDUL PROYEK] -->
-      <h3>Supply Chain Management & ERP</h3>
+      <h3>Machine Learning for Credit Risk Prediction</h3>
 
       <p class="project-category">
-        Data Engineering
+        Data Science
       </p>
 
       <p class="project-description">
-        Developed a supply chain management solution using
-        ERP technology to improve inventory management,
-        business workflows, and operational efficiency.
+This project focuses on predicting loan repayment risks using Machine Learning. It analyzes applicant information, credit history, and previous payment records to identify factors that may lead to payment difficulties.
+
+Several Machine Learning models were developed and compared, including Logistic Regression, Random Forest, XGBoost, LightGBM, and CatBoost. The Stacking Ensemble model achieved the best validation AUC score of **0.7889**.
+
+The results can help financial companies identify high-risk applicants, prioritize further reviews, and make better credit decisions.
       </p>
       <!-- [GANTI GAMBAR PROYEK] Hapus div placeholder ini dan ganti dengan tag <img> seperti di Project 01 jika sudah ada gambar -->
       <div class="project-image-placeholder">
