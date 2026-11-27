@@ -24,14 +24,14 @@ layout: default
 
     <div class="project-content">
       <!-- [GANTI JUDUL PROYEK] Ubah teks di bawah ini untuk mengganti judul proyek -->
-      <h3>Waste Image Classification</h3>
+      <h3>E-Commerce Insights: Sales, Customers & Products</h3>
 
       <p class="project-category">
         Data Science
       </p>
 
       <p class="project-description">
-Analyzed Brazilian e-commerce data from Olist to uncover insights into sales performance, customer behavior, and product demand. The project includes Exploratory Data Analysis (EDA), geographic sales analysis, Customer Lifetime Value (CLV), RFM customer segmentation, ABC product classification, and sales forecasting using ETS and ARIMA models.
+Analyzed Brazilian e-commerce data from Olist to uncover insights into sales performance, customer behavior, and product demand. The project includes Exploratory Data Analysis (EDA), geographic sales analysis, customer lifetime value, RFM customer segmentation, ABC product classification, and sales forecasting using ETS and ARIMA models.
 
 The findings provide business recommendations to improve customer retention, optimize inventory management, and support data-driven business decisions.
       </p>
