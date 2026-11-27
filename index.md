@@ -31,9 +31,9 @@ layout: default
       </p>
 
       <p class="project-description">
-        Developed a computer vision model to classify waste
-        into three categories using deep learning and image
-        augmentation.
+Analyzed Brazilian e-commerce data from Olist to uncover insights into sales performance, customer behavior, and product demand. The project includes Exploratory Data Analysis (EDA), geographic sales analysis, Customer Lifetime Value (CLV), RFM customer segmentation, ABC product classification, and sales forecasting using ETS and ARIMA models.
+
+The findings provide business recommendations to improve customer retention, optimize inventory management, and support data-driven business decisions.
       </p>
       <!-- [GANTI GAMBAR PROYEK] Ganti URL 'src' di bawah dengan link gambar proyek Anda -->
       <img
