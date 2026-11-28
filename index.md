@@ -43,10 +43,9 @@ The findings provide business recommendations to improve customer retention, opt
       >
 
       <div class="project-tags">
-        <span>Python</span>
-        <span>PyTorch</span>
-        <span>Computer Vision</span>
-        <span>Albumentations</span>
+        <span>Data Visualization</span>
+        <span>Business Intelligence</span>
+        <span>Statistical Analysis</span>
       </div>
       <!-- [GANTI LINK PROYEK] Ganti '#' di bawah ini dengan link ke GitHub atau Colab proyek Anda -->
       <a href="#" class="project-link">
@@ -89,10 +88,9 @@ The results provide insights that can help Home Credit Indonesia identify high-r
       </div>
 
       <div class="project-tags">
-        <span>Odoo</span>
-        <span>ERP</span>
-        <span>SQL</span>
-        <span>Data Analysis</span>
+        <span>Python</span>
+        <span>Scikit-learn</span>
+        <span>Ensemble Learning</span>
       </div>
       <!-- [GANTI LINK PROYEK] -->
       <a href="#" class="project-link">
