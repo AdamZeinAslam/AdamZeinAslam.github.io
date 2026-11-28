@@ -83,9 +83,11 @@ Several Machine Learning models were developed and compared, including Logistic 
 The results provide insights that can help Home Credit Indonesia identify high-risk applicants, prioritize further reviews, and make better credit decisions.
       </p>
       <!-- [GANTI GAMBAR PROYEK] Hapus div placeholder ini dan ganti dengan tag <img> seperti di Project 01 jika sudah ada gambar -->
-      <img [class="project-image-placeholder">
-        Project Image](https://github.com/AdamZeinAslam/AdamZeinAslam.github.io/blob/bff9d6c76659cec56a90bdc8c3f52917c6362ad2/assets/img/projects/Screenshot%202026-11-29%20003756.png)
-      >
+<img
+  src="{{ '/assets/img/projects/Screenshot 2026-11-29 003756.png' | relative_url }}"
+  alt="Machine Learning for Credit Risk Prediction"
+  class="project-image"
+>
 
       <div class="project-tags">
         <span>Python</span>
