@@ -117,39 +117,51 @@ The findings provide business recommendations to improve customer retention, opt
        PROJECT 03
        ===================================================== -->
 
-  <article class="project-card">
+ 
+<article class="project-card">
 
-    <div class="project-number">
-      03
+  <div class="project-number">
+    03
+  </div>
+
+  <div class="project-content">
+
+    <h3>Talent Recommendation System Using Machine Learning</h3>
+
+    <p class="project-category">
+      Data Science
+    </p>
+
+    <p class="project-description">
+      VINIX7 Talent Discovery is a web-based talent recommendation system that helps companies find suitable candidates based on their recruitment needs. It analyzes 2,988 candidate profiles using academic backgrounds, career interests, work values, and competencies.
+
+      The system applies Weighted K-Nearest Neighbors (KNN) and Weighted Scoring Model (WSM) to match and rank potential candidates. It also provides candidate evaluation, AI-powered insights, and shortlist management to support data-driven recruitment decisions.
+    </p>
+
+    <!-- Project Image -->
+    <div class="project-image">
+      <img
+        src="{{ '/assets/img/projects/Screenshot%202026-11-30%20001759.png' | relative_url }}"
+        alt="VINIX7 Talent Discovery Application Screenshot"
+        loading="lazy"
+      >
     </div>
 
-    <div class="project-content">
-      <!-- [GANTI JUDUL PROYEK] -->
-      <h3>Financial Transaction Analytics</h3>
+    <div class="project-tags">
+      <span>Streamlit</span>
+      <span>Weighted KNN</span>
+      <span>Data Analytics</span>
+      <span>HR Tech</span>
+    </div>
 
-      <p class="project-category">
-        Data Analytics
-      </p>
+    <a href="#" class="project-link">
+      View Project <span>→</span>
+    </a>
 
-      <p class="project-description">
-        Built an interactive analytics dashboard to explore
-        financial transaction patterns and identify potential
-        anomalies.
-      </p>
-      <!-- [GANTI GAMBAR PROYEK] Hapus div placeholder ini dan ganti dengan tag <img> seperti di Project 01 jika sudah ada gambar -->
-      <div class="project-image-placeholder">
-        Project Image
-      </div>
+  </div>
 
-      <div class="project-tags">
-        <span>Power BI</span>
-        <span>Excel</span>
-        <span>Data Analytics</span>
-      </div>
+</article>
 
-      <a href="#" class="project-link">
-        View Project <span>→</span>
-      </a>
 
     </div>
 
