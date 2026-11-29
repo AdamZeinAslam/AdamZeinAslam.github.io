@@ -113,11 +113,11 @@ The findings provide business recommendations to improve customer retention, opt
 </article>
 
 
-  <!-- =====================================================
-       PROJECT 03
-       ===================================================== -->
+  
+<!-- =====================================================
+     PROJECT 03
+     ===================================================== -->
 
- 
 <article class="project-card">
 
   <div class="project-number">
@@ -138,20 +138,19 @@ The findings provide business recommendations to improve customer retention, opt
       The system applies Weighted K-Nearest Neighbors (KNN) and Weighted Scoring Model (WSM) to match and rank potential candidates. It also provides candidate evaluation, AI-powered insights, and shortlist management to support data-driven recruitment decisions.
     </p>
 
-    <!-- Project Image -->
-    <div class="project-image">
-      <img
-        src="{{ '/assets/img/projects/Screenshot%202026-11-30%20001759.png' | relative_url }}"
-        alt="VINIX7 Talent Discovery Application Screenshot"
-        loading="lazy"
-      >
-    </div>
+    <img
+      src="{{ '/assets/img/projects/Screenshot 2026-11-30 001759.png' | relative_url }}"
+      alt="VINIX7 Talent Discovery Dashboard"
+      class="project-image"
+      loading="lazy"
+    >
 
     <div class="project-tags">
+      <span>Python</span>
       <span>Streamlit</span>
       <span>Weighted KNN</span>
-      <span>Data Analytics</span>
-      <span>HR Tech</span>
+      <span>Machine Learning</span>
+      <span>Generative AI</span>
     </div>
 
     <a href="#" class="project-link">
@@ -161,10 +160,5 @@ The findings provide business recommendations to improve customer retention, opt
   </div>
 
 </article>
-
-
-    </div>
-
-  </article>
 
 </section>
