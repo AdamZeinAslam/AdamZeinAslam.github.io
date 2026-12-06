@@ -48,7 +48,7 @@ The findings provide business recommendations to improve customer retention, opt
         <span>Statistical Analysis</span>
       </div>
       <!-- [GANTI LINK PROYEK] Ganti '#' di bawah ini dengan link ke GitHub atau Colab proyek Anda -->
-      <a href="#" class="project-link">
+      <a href="https://www.kaggle.com/code/adamzeinaslam/e-commerce-analysis-project" class="project-link">
         View Project <span>→</span>
       </a>
 
@@ -104,7 +104,7 @@ The findings provide business recommendations to improve customer retention, opt
       <span>Ensemble Learning</span>
     </div>
 
-    <a href="#" class="project-link">
+    <a href="https://github.com/AdamZeinAslam/Home-Credit-Risk-Scoring" class="project-link">
       View Project <span>→</span>
     </a>
 
@@ -153,7 +153,7 @@ The findings provide business recommendations to improve customer retention, opt
       <span>Generative AI</span>
     </div>
 
-    <a href="#" class="project-link">
+    <a href="https://github.com/AdamZeinAslam/B2B_Talent_Discovery" class="project-link">
       View Project <span>→</span>
     </a>
 
