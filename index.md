@@ -161,4 +161,61 @@ The findings provide business recommendations to improve customer retention, opt
 
 </article>
 
+  
+<!-- =====================================================
+     PROJECT 04
+     ===================================================== -->
+
+<article class="project-card">
+
+  <div class="project-number">
+    04
+  </div>
+
+  <div class="project-content">
+
+    <h3>Financial Transaction Anomaly Detection</h3>
+
+    <p class="project-category">
+      Data Analytics
+    </p>
+
+    <p class="project-description">
+      Developed a financial transaction analytics project
+      to identify unusual transaction patterns and potential
+      anomalies. The project involved processing and analyzing
+      more than 5,000 financial transaction records using
+      Excel, SQL, and Power Query.
+
+      An interactive Power BI dashboard was developed to
+      visualize transaction patterns, monitor key financial
+      indicators, and support fraud risk monitoring.
+      The solution improved transaction monitoring efficiency
+      by 35%, helping identify potentially suspicious
+      financial activities.
+    </p>
+
+    <img
+      src="{{ '/assets/img/projects/financial-anomaly-detection.png' | relative_url }}"
+      alt="Financial Transaction Anomaly Detection"
+      class="project-image"
+    >
+
+    <div class="project-tags">
+      <span>Power BI</span>
+      <span>SQL</span>
+      <span>Excel</span>
+      <span>Power Query</span>
+      <span>Data Analytics</span>
+    </div>
+
+    <a href="#" class="project-link">
+      View Project <span>→</span>
+    </a>
+
+  </div>
+
+</article>
+
+
 </section>
