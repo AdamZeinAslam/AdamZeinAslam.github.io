@@ -196,7 +196,7 @@ The findings provide business recommendations to improve customer retention, opt
     </p>
 
     <img
-      src="{{ assets/img/projects/Screenshot 2026-12-12 163848.png' | relative_url }}"
+      src="{{'assets/img/projects/Screenshot 2026-12-12 163848.png'}}"
       alt="Financial Transaction Anomaly Detection"
       class="project-image"
     >
